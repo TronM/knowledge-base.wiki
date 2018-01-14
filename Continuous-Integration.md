@@ -1,18 +1,16 @@
-# 持续集成
-
 创睦使用jenkins作为持续集成的工具
 
 ## 控制台界面
 [http://ci.tron-m.com:8080](http://ci.tron-m.com:8080)
 
-### 配置相关
+## 配置相关
 
-#### 安全权限
+### 安全权限
 
-#### Github集成
+### Github集成
 
-#### Bitbucket集成
+### Bitbucket集成
 
-#### NodeJS环境
+### NodeJS环境
 
-#### MC-Upload工具
+### MC-Upload工具

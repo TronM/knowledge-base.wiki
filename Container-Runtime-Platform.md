@@ -1,6 +1,4 @@
-# 创睦CRP
-
-基于Openshift的Docker容器集群
+创睦CRP（Container Runtime Platform）, 是基于Openshift的Docker容器集群
 
 ## 服务器
 

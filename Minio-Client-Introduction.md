@@ -1,5 +1,3 @@
-# Minio Client
-
 Minio客户端工可以被使用作为上传内容到Minio服务器或者Amazon对象存储的工具。
 
 ## 安装
