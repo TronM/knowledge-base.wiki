@@ -4,6 +4,8 @@ Docker相关技术的教程
 
 Java号称“一次编译，到处运行”。Docker则是：“一次封装，到处运行”。
 
+常用命令：
+
 * [docker run](#docker-run)
 * [docker exec](#docker-exec)
 * [docker start](#docker-start)
@@ -193,7 +195,9 @@ services:
     image: postgres
 ```
 
-### 命令
+### 用法
+
+在docker-compose.yml所在目录执行以下命令，可以创建，开启，删除此文件中定义的服务。
 
 ```
 # 为一个服务构建，创建，开启，并载入容器
