@@ -4,6 +4,16 @@ Docker相关技术的教程
 
 Java号称“一次编译，到处运行”。Docker则是：“一次封装，到处运行”。
 
+* [docker run](#docker-run)
+* [docker exec](#docker-exec)
+* [docker start](#docker-start)
+* [docker stop](#docker-stop)
+* [docker restart](#docker-restart)
+* [docker rm](#docker-rm)
+* [docker stats](#docker-stats)
+* [docker images](#docker-images)
+* [docker pull](#docker-pull)
+
 ### docker run
 
 创建新的容器，并执行命令
@@ -37,20 +47,6 @@ $ docker exec -d ubuntu_bash touch /tmp/execWorks
 $ docker exec -it ubuntu_bash bash
 ```
 
-### docker restart
-
-重启一个或多个容器
-
-```
-docker restart [OPTIONS] CONTAINER [CONTAINER...]
-```
-
-例子
-
-```bash
-$ docker restart my_container
-```
-
 ### docker start
 
 开启一个或多个停止的容器
@@ -79,7 +75,21 @@ docker stop [OPTIONS] CONTAINER [CONTAINER...]
 $ docker stop my_container
 ```
 
-### docker stop
+### docker restart
+
+重启一个或多个容器
+
+```
+docker restart [OPTIONS] CONTAINER [CONTAINER...]
+```
+
+例子
+
+```bash
+$ docker restart my_container
+```
+
+### docker rm
 
 删除一个或多个容器
 
@@ -160,6 +170,30 @@ docker pull debian:jessie
 ```
 
 ## Docker Compose
+
+Docker Compose作为docker集群管理的基础, 实现了以代码来描述服务平台和框架。
+
+### docker-compose.yml
+
+Compose文件描述了一个服务中所有所需的容器，属性，及相互之间的依赖关系等。
+
+例子
+
+```
+version: '3'
+services:
+  web:
+    build: .
+    depends_on:
+      - db
+      - redis
+  redis:
+    image: redis
+  db:
+    image: postgres
+```
+
+### 命令
 
 ```
 # 为一个服务构建，创建，开启，并载入容器
