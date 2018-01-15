@@ -32,6 +32,13 @@ mc config host add <ALIAS> <YOUR-S3-ENDPOINT> <YOUR-ACCESS-KEY> <YOUR-SECRET-KEY
 ```bash
 mc config host add minio http://192.168.1.51 BKIKJAA5BMMU2RHO6IBB V7f1CwQqAcwo80UEIJEjc5gVQUSSx5ohQ9GSrr12 S3v4
 ```
+#### 获取minio的ACCESS-KEY和SECRET-KEY
+1. 登录部署了minio的机器
+2. 查看minio配置文件
+```bash
+cat /data/minio/config/config.json
+```
+3. 输出的json->credential字段下的accessKey和secretKey
 
 ## 上传
 
